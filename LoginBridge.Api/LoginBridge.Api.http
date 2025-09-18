@@ -1,0 +1,6 @@
+@LoginBridge.Api_HostAddress = http://localhost:5173
+
+GET {{LoginBridge.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
